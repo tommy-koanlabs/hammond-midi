@@ -1,0 +1,8 @@
+Here is a question. My relay circuit is only partially designed, and not tested. The selector switch is a DP3T and has a truth table:
+
+Pos.    SW1 SW2
+1       NO  NC
+2       NC  NC
+3       NC  NO
+
+On position 1 and 3 it connects 5V directly to Relay 1 (K1) and Relay 2 (K2). All relays are DPDT. On position 2 the NC sides of both poles on the selector SW1 and SW2 connect to an AND gate, connected to a PMOS driving the third relay K3. This routes power to all three end connections.
